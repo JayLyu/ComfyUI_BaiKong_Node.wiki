@@ -1,6 +1,6 @@
 Welcome to the ComfyUI_BaiKong_Node wiki!
 
-## Get Color 获取颜色
+## Get Color | 获取颜色
 
 Get the colors palette from image
 
@@ -8,7 +8,7 @@ Get the colors palette from image
 
 ![Workflow](https://github.com/user-attachments/assets/af267552-565b-4035-b03c-4d187c60014f)
 
-## Random Layout 随机布局
+## Random Layout | 随机布局
 
 Extract black lines from path_image as a path, and randomly scatter batch images along this path.
 
@@ -16,7 +16,7 @@ Extract black lines from path_image as a path, and randomly scatter batch images
 
 ![ImageRandomLayout](https://github.com/user-attachments/assets/69e99b56-567f-41c9-a444-84e44befad15)
 
-## Print Image 打印图片
+## Print Image | 打印图片
 
 Send the input image to a printer for printing. Supports Windows and Mac systems.
 
